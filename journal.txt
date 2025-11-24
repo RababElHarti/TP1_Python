@@ -1,0 +1,3 @@
+2025-11-23T23:29:48.604248 — Préparer la réunion du projet X
+2025-11-23T23:29:49.605833 — Faire la revue de code
+2025-11-23T23:29:50.606289 — Envoyer le rapport hebdomadaire
